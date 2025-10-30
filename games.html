@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games - Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="games.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Gaming<span>Hub</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html" class="active">Games</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Games Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our Games Collection</h2>
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-img" style="background-image: url('https://wallpapers.com/images/hd/playerunknown-s-battlegrounds-game-banner-jni41to136l2dhmu.jpg')"></div>
+                    <h3>Action Games</h3>
+                    <p>High-octane action and adventure</p>
+                    <a href="#" class="btn btn-primary">Play Now</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img" style="background-image: url('https://4kwallpapers.com/images/walls/thumbs_2t/24137.jpg')"></div>
+                    <h3>RPG</h3>
+                    <p>Role-playing adventures</p>
+                    <a href="#" class="btn btn-primary">Play Now</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img" style="background-image: url('https://gamesroid.com/wp-content/uploads/2025/06/EA-Sports-FC-25-1024x576.webp')"></div>
+                    <h3>Sports</h3>
+                    <p>Realistic sports simulation</p>
+                    <a href="#" class="btn btn-primary">Play Now</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img" style="background-image: url('https://cdn.mos.cms.futurecdn.net/45eMitdHZ2BgW5WFLxn2cg-1200-80.jpg')"></div>
+                    <h3>Strategy</h3>
+                    <p>Tactical gameplay</p>
+                    <a href="#" class="btn btn-primary">Play Now</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img" style="background-image: url('https://4kwallpapers.com/images/wallpapers/god-of-war-video-game-2880x1800-13010.jpg')"></div>
+                    <h3>Adventure</h3>
+                    <p>Explore amazing worlds</p>
+                    <a href="#" class="btn btn-primary">Play Now</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img" style="background-image: url('https://www.gtplanet.net/wp-content/uploads/2021/11/ForzaHorizon5_Launch_Preview-04_16x9_WM.jpg')"></div>
+                    <h3>Racing</h3>
+                    <p>High-speed competition</p>
+                    <a href="#" class="btn btn-primary">Play Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Gaming Hub</h3>
+                    <p>Your ultimate destination for all things gaming. Join our community and never miss an update!</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="games.html">Games</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">Discord</a>
+                        <a href="#" class="social-icon">Twitter</a>
+                        <a href="#" class="social-icon">Twitch</a>
+                        <a href="#" class="social-icon">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gaming Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.getElementById('navToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            navToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                navToggle.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
